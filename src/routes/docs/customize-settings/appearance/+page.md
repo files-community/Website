@@ -45,7 +45,7 @@ Want to go further? You can modify areas like the address bar and file pane by e
 
 1. Open **Settings > Advanced > Edit settings file**.
 2. Use a text editor to find and adjust any of the keys below. If a key isn't in the file yet, add it.
-3. Save the file. Files applies the changes to every open window right away.
+3. Save the file.
 
 | Key                                 | Default value |
 | ----------------------------------- | ------------- |

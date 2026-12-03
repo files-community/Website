@@ -23,7 +23,7 @@ Lets you load previously exported settings to restore preferences.
 
 ## Edit settings file
 
-Opens the configuration file in your default text editor. This gives you full access to advanced customization options like additional theme colors and layout preferences. Changes are applied to every open Files window as soon as the file is saved, so there's no need to close Files first.
+Opens the configuration file in your default text editor. This gives you full access to advanced customization options like additional theme colors and layout preferences.
 
 ## Open Files on Windows startup
 
