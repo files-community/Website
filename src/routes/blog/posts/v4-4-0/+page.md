@@ -66,6 +66,10 @@ The icons for the layout options have been updated. (Thanks @mdtauk!)
 
 Folder aliases provide a quick way to jump to frequently used folders. Any folder can be assigned an alias, which is a short name that opens the folder from anywhere in Files when typed after **@** in the Omnibar. For example, assigning the alias `work` to a project folder means `@work` opens that folder. Aliases are created and managed under **Folder aliases** in the Folders settings, which includes a few built-in aliases for common folders, such as `@documents` and `@downloads`, to start with. (Thanks @yair100!)
 
+<figure>
+    <img src="/blog-resources/v4-4-0/FolderAliases.webp" alt="Folder alias suggestions in the Omnibar" />
+</figure>
+
 ### Natural language search
 
 Search in the Omnibar now supports everyday phrases such as "pdfs from last month over 5 mb" or "photos from july". The request is converted into search filters for file type, name, date, and size using the on-device language model included with Windows on Copilot+ PCs. This can be turned off under **Use natural language search** in the Folders settings. (Thanks @yair100!)

@@ -39,6 +39,9 @@ Folder aliases provide a quick way to jump to frequently used folders. Any folde
 
 Typing `@` on its own lists every alias, and the list narrows as you type. Pressing `Enter` opens the selected alias. You can also press the `@` key while browsing a folder to open the Omnibar with `@` already typed.
 
+![Folder aliases](/blog-resources/v4-4-0/FolderAliases.webp)
+_Folder alias suggestions in the Omnibar_
+
 Aliases are created and managed under **Folder aliases** in the [Files & folders](/docs/customize-settings/files-and-folders#folder-aliases) settings. A few built-in aliases for common folders, such as `@documents` and `@downloads`, are included to start with.
 
 ### Command Palette
