@@ -37,7 +37,10 @@ _Edit path in the Omnibar_
 
 Folder aliases provide a quick way to jump to frequently used folders. Any folder can be assigned an alias, which is a short name that opens the folder from anywhere in Files when typed after `@` in the Omnibar. For example, assigning the alias `work` to a project folder means `@work` opens that folder.
 
-Typing `@` on its own lists every alias, and the list narrows as you type. Pressing `Enter` opens the selected alias.
+Typing `@` on its own lists every alias, and the list narrows as you type. Pressing `Enter` opens the selected alias. You can also press the `@` key while browsing a folder to open the Omnibar with `@` already typed.
+
+![Folder aliases](/blog-resources/v4-4-0/FolderAliases.webp)
+_Folder alias suggestions in the Omnibar_
 
 Aliases are created and managed under **Folder aliases** in the [Files & folders](/docs/customize-settings/files-and-folders#folder-aliases) settings. A few built-in aliases for common folders, such as `@documents` and `@downloads`, are included to start with.
 
@@ -63,6 +66,8 @@ Search mode allows users to search within the current directory or across indexe
 - Or use the `Ctrl + F` keyboard shortcut.
 
 The search box is automatically focused when opened. Suggestions appear in a flyout, with the first suggestion selected automatically as you type. The first suggestion is a **Search for** entry for the text you've typed, so pressing `Enter` opens the full search results page. Use the arrow keys to select a different suggestion.
+
+On Copilot+ PCs, search also understands everyday phrases such as "pdfs from last month over 5 mb" or "photos from july". The phrase is converted into search filters for file type, name, date, and size using the on-device language model included with Windows. This can be turned off under **Use natural language search** in the [Files & folders](/docs/customize-settings/files-and-folders#use-natural-language-search) settings.
 
 When you're on the Settings page, search mode switches to searching settings instead of files — type a setting name and pick it from the suggestions to jump straight to that location.
 
