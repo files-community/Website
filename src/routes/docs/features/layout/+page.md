@@ -46,8 +46,6 @@ To customize individual folder views independently, simply toggle this setting o
 
 Items can be sorted and grouped by any column that's available in the [Details](#details-view) layout, including the file properties that Windows provides, such as the album of a song or the date a picture was taken. The **Sort by** and **Group by** menus, in the toolbar and in the context menu, list the options that suit the current location, and the remaining options are available from **More sort options** and **More groups**, which open a window with every option and a search box.
 
-Date properties can be grouped by day, month or year, and items without a value are placed in their own group.
-
 The default sort and group options for new folders can be set on the **Layout** settings page.
 
 ### Sort by
