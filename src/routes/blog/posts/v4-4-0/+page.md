@@ -2,7 +2,7 @@
 title: Announcing Files v4.4
 description: We're excited to announce the general availability of Files v4.4.
 thumbnail: /blog-resources/v4-4-0/Hero.webp
-date: 12/3/2026
+date: 12/6/2026
 author: files-community
 ---
 
