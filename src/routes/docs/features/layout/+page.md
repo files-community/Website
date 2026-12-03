@@ -11,8 +11,7 @@ The **Layout** settings page lets you control how items are displayed across fol
 
 Choose from several layout modes based on your workflow or visual preferences:
 
-- **Details**: Presents items in a Data Grid with resizable columns. Ideal for viewing metadata at a glance.  
-  _(Note: Column rearrangement is not yet supported.)_
+- **Details**: Presents items in a Data Grid with resizable and reorderable columns. Ideal for viewing metadata at a glance.
 - **List**: A minimalist column layout that shows each file's icon and name. Great for quick navigation through large directories.
 - **Cards**: Displays larger icons and additional context such as file type or previews. A more visual and descriptive layout.
 - **Grid**: Emphasizes icons and spacing, offering a visual overview that's perfect for images and media-heavy folders.
@@ -45,16 +44,25 @@ To customize individual folder views independently, simply toggle this setting o
 
 ## Sorting and grouping
 
+Items can be sorted and grouped by any column that's available in the [Details](#details-view) layout, including the file properties that Windows provides, such as the album of a song or the date a picture was taken. The **Sort by** and **Group by** menus, in the toolbar and in the context menu, list the options that suit the current location, and the remaining options are available from **More sort options** and **More groups**, which open a window with every option and a search box.
+
+The options in the menus are based on the location being viewed:
+
+- **Folders**: General options such as name, date modified, type and size.
+- **Pictures**: Options such as date taken, dimensions and rating, when most of the items in a folder are pictures.
+- **Videos**: Options such as length, dimensions and date recorded, when most of the items in a folder are videos.
+- **Music**: Options such as artist, album and genre, when most of the items in a folder are music.
+- **Recycle Bin**: Options such as original path and date deleted.
+- **Libraries** and other Windows locations offer the options that Windows provides for them.
+- **Git repositories** add options such as Git status, commit author and last commit date.
+
+Date properties can be grouped by day, month or year, and items without a value are placed in their own group.
+
+The default sort and group options for new folders can be set on the **Layout** settings page.
+
 ### Sort by
 
-Choose the attribute used to order your items:
-
-- Name
-- Date modified
-- Date created
-- Size
-- Type
-- Tag
+Choose the attribute used to order your items. The settings page lists the common options, such as name, date modified, date created, size, type and tag, followed by the file properties that Windows provides.
 
 ### Sort in descending order
 
@@ -70,15 +78,7 @@ Set the order in which folders and files appear:
 
 ### Group by
 
-Organize your items into groups by:
-
-- None
-- Name
-- Date modified
-- Date created
-- Size
-- Type
-- Tag
+Organize your items into groups by any of the options available for sorting, or choose **None** to turn grouping off.
 
 ### Group in descending order
 
@@ -90,13 +90,21 @@ Customize the time interval used for grouping by date (e.g., day, month, year).
 
 ## Details view
 
-When using **Details** layout, you can customize which columns are shown. Support for additional columns is planned, but in the meantime you can toggle the the following columns:
+The **Details** layout shows information about each item in columns. In addition to the tags, size, type, date modified and date created columns, any file property that Windows provides can be added as a column. For example, a music folder can show the artist, album and length of each track, and a photo folder can show the date taken and dimensions of each picture.
 
-- Tags
-- Size
-- Type
-- Date modified
-- Date created
+### Choosing columns
+
+Right-click a column header to show or hide columns. The columns that suit the current location are listed first, and the others are under **More**. Select **More columns…** to open the **Choose columns** window, which lists every available column by category and includes a search box. The window also shows the columns in the current view, where they can be reordered, removed, or used to sort the items. The **Choose columns** window can also be opened from the [Command Palette](/docs/features/command-palette/).
+
+![Choose columns window](/blog-resources/v4-4-0/ChooseColumns.webp)
+
+### Reordering columns
+
+Drag a column header to a new position to change the order of the columns. The order can also be changed by dragging the columns in the **Choose columns** window.
+
+### Default columns
+
+The columns shown by default in new folders can be set under **Columns** on the **Layout** settings page.
 
 Note: To set different columns per folder, make sure **sync layout and sorting preferences** is turned off.
 
