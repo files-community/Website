@@ -44,8 +44,7 @@ Pick from a curated palette or use the color picker to select a custom color—f
 Want to go further? You can modify areas like the address bar and file pane by editing the settings file directly:
 
 1. Open **Settings > Advanced > Edit settings file**.
-2. Use a text editor to find and adjust any of the keys below. If a key isn't in the file yet, add it.
-3. Save the file.
+2. Use a text editor to find and adjust any of the keys below.
 
 | Key                                 | Default value |
 | ----------------------------------- | ------------- |
