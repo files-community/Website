@@ -2,7 +2,7 @@
 title: Announcing Files v4.4
 description: We're excited to announce the general availability of Files v4.4.
 thumbnail: /blog-resources/v4-4-0/Hero.webp
-date: 12/3/2026
+date: 12/6/2026
 author: files-community
 ---
 
@@ -118,6 +118,8 @@ The download size has been decreased. The app now uses the SQLite library includ
 
 - Fixed a potential race condition during launch.
 - Fixed a crash that occurred when Files was opened from an invalid link.
+- Fixed a crash that occurred when Files was activated while a folder in the Columns layout was loading.
+- Fixed an issue where the window didn't close when it was closed by another app.
 - Fixed an issue where hidden progress indicators were still animating.
 - Fixed an issue where tooltips covered the caption buttons.
 - Fixed an issue where pasting text in the Omnibar would sometimes close it.
@@ -138,6 +140,7 @@ The download size has been decreased. The app now uses the SQLite library includ
 - Fixed an issue where the preview pane couldn't play a media file after it was renamed.
 - Fixed a crash that occurred when previewing some Markdown files.
 - Fixed an issue where the app froze when deleting a folder that contained a file in use by another app.
+- Fixed a crash that occurred when the app using a file closed while Files was checking which app was using it.
 - Fixed an issue where a renamed file kept its old type and size when its extension was changed.
 - Fixed an issue where creating a shortcut from the **Create shortcut** dialog added the .lnk extension twice.
 - Fixed an issue where deleted or moved alternate data streams were still displayed until the folder was refreshed.
@@ -147,7 +150,7 @@ The download size has been decreased. The app now uses the SQLite library includ
 - Fixed an issue where the Tags widget on the Home page still showed deleted tags.
 - Fixed an issue where every subfolder of an Autodesk drive was listed under Cloud Drives in the sidebar.
 - Fixed an issue where credentials included in FTP addresses weren't used when connecting.
-- Fixed a crash that occurred when closing a tab while it was loading.
+- Fixed crashes that occurred when closing a tab while it was navigating or loading.
 - Fixed a crash that occurred when dragging items from some apps.
 - Fixed crashes that could occur when opening tabs and folders.
 
