@@ -46,16 +46,6 @@ To customize individual folder views independently, simply toggle this setting o
 
 Items can be sorted and grouped by any column that's available in the [Details](#details-view) layout, including the file properties that Windows provides, such as the album of a song or the date a picture was taken. The **Sort by** and **Group by** menus, in the toolbar and in the context menu, list the options that suit the current location, and the remaining options are available from **More sort options** and **More groups**, which open a window with every option and a search box.
 
-The options in the menus are based on the location being viewed:
-
-- **Folders**: General options such as name, date modified, type and size.
-- **Pictures**: Options such as date taken, dimensions and rating, when most of the items in a folder are pictures.
-- **Videos**: Options such as length, dimensions and date recorded, when most of the items in a folder are videos.
-- **Music**: Options such as artist, album and genre, when most of the items in a folder are music.
-- **Recycle Bin**: Options such as original path and date deleted.
-- **Libraries** and other Windows locations offer the options that Windows provides for them.
-- **Git repositories** add options such as Git status, commit author and last commit date.
-
 Date properties can be grouped by day, month or year, and items without a value are placed in their own group.
 
 The default sort and group options for new folders can be set on the **Layout** settings page.
