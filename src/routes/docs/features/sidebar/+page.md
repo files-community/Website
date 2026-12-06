@@ -24,6 +24,10 @@ To hide a section you don't use, right-click its header and select the option to
 
 Drag a folder onto the **Pinned** section to pin it, or right-click the folder and select **Pin to sidebar**. To remove one, right-click the pinned folder and select **Unpin from sidebar**. Both actions are also available in the [Command Palette](/docs/features/command-palette/).
 
+## Reordering pinned folders
+
+Drag a pinned folder to a new position in the **Pinned** section to change the order. Folders dragged from elsewhere can also be dropped between pinned folders to pin them at that position. The order is shared with the **Quick access** widget on the Home page.
+
 ## Expanding folders
 
 Folders in the sidebar can be expanded with the chevron next to them, letting you browse subfolders without leaving the current location.

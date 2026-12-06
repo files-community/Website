@@ -17,7 +17,7 @@ PowerToys Peek is a tool for previewing files on Windows. If you already have Po
 
 ## QuickLook
 
-QuickLook is a popular tool for previewing files on Windows. If you already have QuickLook installed, ther'’s no need for additional setup. Just select an item in Files, and press the space key to see a preview. You can also use the arrow keys to navigate through the previews of different items. To learn more about QuickLook, please see their GitHub repo https://github.com/QL-Win/QuickLook.
+QuickLook is a popular tool for previewing files on Windows. If you already have QuickLook installed, there's no need for additional setup. Just select an item in Files, and press the space key to see a preview. You can also use the arrow keys to navigate through the previews of different items. To take a quick peek, hold the space key instead: the preview stays open for as long as the key is held and closes when it's released. To learn more about QuickLook, please see their GitHub repo https://github.com/QL-Win/QuickLook.
 
 ## SeerPro
 

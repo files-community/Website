@@ -44,8 +44,7 @@ Pick from a curated palette or use the color picker to select a custom color—f
 Want to go further? You can modify areas like the address bar and file pane by editing the settings file directly:
 
 1. Open **Settings > Advanced > Edit settings file**.
-2. Close Files completely via the system tray ("Quit") before making edits.
-3. Use a text editor to find and adjust any of the keys below.
+2. Use a text editor to find and adjust any of the keys below.
 
 | Key                                 | Default value |
 | ----------------------------------- | ------------- |
@@ -54,7 +53,7 @@ Want to go further? You can modify areas like the address bar and file pane by e
 | `AppThemeToolbarBackgroundColor`    | `#00000000`   |
 | `AppThemeSidebarBackgroundColor`    | `#00000000`   |
 | `AppThemeFileAreaBackgroundColor`   | `#00000000`   |
-| `AppThemeInfoBackgroundColor`       | `#00000000`   |
+| `AppThemeInfoPaneBackgroundColor`   | `#00000000`   |
 
 ## Custom fonts
 
