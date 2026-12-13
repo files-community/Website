@@ -13,13 +13,13 @@ An update icon should be displayed in the top right corner of the app for existi
 ## Contents
 
 - [What's new in Files v4.4.1](#whats-new-in-files-v441)
-  - [Calculate folder sizes](#calculate-folder-sizes)
+  - [Calculate folder sizes action](#calculate-folder-sizes-action)
   - [Folder names in the address bar](#folder-names-in-the-address-bar)
 - [Fixes](#fixes)
 
 ## What's new in Files v4.4.1
 
-### Calculate folder sizes
+### Calculate folder sizes action
 
 A new **Calculate folder sizes** action calculates the size of every folder in the current folder at once, the same as clicking **View size** on each one. It is available from the Command Palette and can be assigned a custom shortcut. (Thanks @yair100!)
 
